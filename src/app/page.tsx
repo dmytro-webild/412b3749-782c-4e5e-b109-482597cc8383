@@ -75,7 +75,7 @@ export default function LandingPage() {
           handle: "@sarahc",
           testimonial: "Pixify transformed our brand identity into something truly futuristic.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-abstract-cyber-particles-background-with-shallow-depth-field_1048-13249.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-abstract-cyber-particles-background-with-shallow-depth-field_1048-13249.jpg?_wi=1",
           imageAlt: "neon abstract background",
         },
         {
@@ -83,7 +83,7 @@ export default function LandingPage() {
           handle: "@marcusv",
           testimonial: "The best creative agency I have ever worked with. Truly professional.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/logo-design-with-splash-different-colors-generative-ai_169016-34135.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/logo-design-with-splash-different-colors-generative-ai_169016-34135.jpg?_wi=1",
           imageAlt: "branding icon tech",
         },
         {
@@ -91,7 +91,7 @@ export default function LandingPage() {
           handle: "@elenar",
           testimonial: "Absolutely stunning work, they hit the mark on every project.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/mandala-geometric-symbol-digital-art-style_23-2151797027.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/mandala-geometric-symbol-digital-art-style_23-2151797027.jpg?_wi=1",
           imageAlt: "social media icon",
         },
         {
@@ -99,7 +99,7 @@ export default function LandingPage() {
           handle: "@davidk",
           testimonial: "Their design process is smooth, efficient, and highly creative.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smartphones-sharing-information-with-their-applications_1134-87.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smartphones-sharing-information-with-their-applications_1134-87.jpg?_wi=1",
           imageAlt: "ui ux icon",
         },
         {
@@ -107,7 +107,7 @@ export default function LandingPage() {
           handle: "@alexw",
           testimonial: "Highly recommended for any brand looking to stand out.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-open-laptop-fly-air-computer-mouse_107791-16560.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-open-laptop-fly-air-computer-mouse_107791-16560.jpg?_wi=1",
           imageAlt: "web development icon",
         },
       ]}
@@ -121,7 +121,7 @@ export default function LandingPage() {
           href: "#portfolio",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/3d-render-abstract-cyber-particles-background-with-shallow-depth-field_1048-13249.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/3d-render-abstract-cyber-particles-background-with-shallow-depth-field_1048-13249.jpg?_wi=2"
       mediaAnimation="blur-reveal"
       avatars={[
         {
@@ -178,22 +178,22 @@ export default function LandingPage() {
         {
           title: "Logo & Branding",
           description: "Crafting timeless brand identities that stand the test of time.",
-          imageSrc: "http://img.b2bpic.net/free-photo/logo-design-with-splash-different-colors-generative-ai_169016-34135.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/logo-design-with-splash-different-colors-generative-ai_169016-34135.jpg?_wi=2",
         },
         {
           title: "Social Media",
           description: "Engaging creatives that capture your audience's attention instantly.",
-          imageSrc: "http://img.b2bpic.net/free-photo/mandala-geometric-symbol-digital-art-style_23-2151797027.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/mandala-geometric-symbol-digital-art-style_23-2151797027.jpg?_wi=2",
         },
         {
           title: "UI/UX Design",
           description: "Data-driven interface design focused on seamless user experiences.",
-          imageSrc: "http://img.b2bpic.net/free-photo/smartphones-sharing-information-with-their-applications_1134-87.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smartphones-sharing-information-with-their-applications_1134-87.jpg?_wi=2",
         },
         {
           title: "Web Design",
           description: "Full-stack web development with a modern, high-performance edge.",
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-open-laptop-fly-air-computer-mouse_107791-16560.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-open-laptop-fly-air-computer-mouse_107791-16560.jpg?_wi=2",
         },
       ]}
       title="Core Services"
@@ -308,7 +308,7 @@ export default function LandingPage() {
       title="Ready to launch your vision?"
       description="Get in touch with us for a free discovery call or inquiry regarding our design services."
       mediaAnimation="slide-up"
-      imageSrc="http://img.b2bpic.net/free-photo/3d-render-abstract-cyber-particles-background-with-shallow-depth-field_1048-13249.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/3d-render-abstract-cyber-particles-background-with-shallow-depth-field_1048-13249.jpg?_wi=3"
     />
   </div>
 
